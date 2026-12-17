@@ -125,6 +125,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.015em; }
 .table td.get { text-align: right; white-space: nowrap; font-weight: 400; }
 .table.downloads td { vertical-align: middle; }
 .table .get .btn { padding: 8px 16px; }
+.table .get .source { display: block; margin-top: 6px; font-size: 0.85rem; color: var(--soft); }
 .table .soon { color: var(--soft); font-weight: 600; }
 .soon-note { color: var(--ink); font-weight: 500; }
 .note { color: var(--soft); font-size: 0.95rem; max-width: 70ch; margin-top: 18px; }
